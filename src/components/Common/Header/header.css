@@ -1,0 +1,99 @@
+/* Navbar background white */
+header .navbar {
+  background-color: white !important;
+}
+
+/* Navbar Brand */
+header .navbar .navbar-brand a {
+  font-size: 22px;
+  line-height: 150%;
+  font-family: var(--fontFamily1);
+  font-weight: bold;
+  text-transform: capitalize;
+  text-decoration: none;
+  color: black !important;
+}
+
+/* Navbar Links */
+header .navbar .nav-link,
+header .navbar .dropdown-item {
+  color: black !important;
+  font-size: var(--bodyText);
+  line-height: 150%;
+  font-family: var(--fontFamily);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Hover effects */
+header .navbar .nav-link:hover,
+header .navbar .dropdown-item:hover {
+  color: var(--primaryClr) !important;
+  text-decoration: none;
+}
+
+/* Sticky menu styles */
+.is-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white !important;
+  animation: smothScroll 1s forwards;
+  z-index: 999;
+}
+
+@keyframes smothScroll {
+  0% {
+    transform: translateY(-40px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Sticky state text colors */
+.is-sticky .navbar .navbar-brand a,
+.is-sticky .navbar .nav-link,
+.is-sticky .navbar .dropdown-item {
+  color: black !important;
+}
+
+/* Sticky state hover */
+.is-sticky .navbar .nav-link:hover,
+.is-sticky .navbar .dropdown-item:hover {
+  color: var(--primaryClr) !important;
+}
+
+/* Header base styles */
+header {
+  position: absolute;
+  top: 0;
+  z-index: 999;
+  padding: 12px 0px;
+  width: 100%;
+}
+
+/* Book Now button styles (example) */
+.primaryBtn {
+  background-color: var(--primaryClr);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.primaryBtn:hover {
+  background-color: darken(var(--primaryClr), 10%);
+  color: black;
+}
+
+/* Responsive toggle button */
+@media only screen and (max-width: 991px) {
+  header .navbar .navbar-toggler {
+    color: black !important;
+    border-color: black !important;
+  }
+}
